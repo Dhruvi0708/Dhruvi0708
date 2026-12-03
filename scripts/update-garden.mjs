@@ -65,7 +65,8 @@ function renderGarden({ contributionsCollection, repositories }) {
 <text x="32" y="48" font-size="28">The contribution garden</text>
 <text x="32" y="79" font-size="17">${calendar.totalContributions} contributions · ${current}-day current streak · ${longest}-day longest streak</text>
 <text x="32" y="264" font-size="15">${escapeXml(days[0]?.date ?? '')} to ${escapeXml(days.at(-1)?.date ?? '')} · lighter to deeper colours show more activity</text>
-<text x="32" y="293" font-size="15">${primary ? 'Primary languages across recent public repositories: ' + escapeXml(primary) : 'Primary languages are unavailable for the repositories returned.'}</text>
+<text x="32" y="288" font-size="14">Primary languages across recent public repositories</text>
+<text x="32" y="307" font-size="14">${primary ? escapeXml(primary) : 'No primary languages available'}</text>
 </g>
 ${plots}
 <g class="cat"><g transform="translate(38 215)" fill="#FFC8DD" stroke="#59405C" stroke-width="1.5" stroke-linecap="round"><path d="M0 8 3 0l6 4h9l6-4 3 8q4 15-13 15T0 8Z"/><path d="M26 17q11 1 10-7M7 12l3 1m8-1 3-1" fill="none"/></g></g>
