@@ -21,6 +21,13 @@ function escapeXml(value) {
 function renderGarden({ contributionsCollection, repositories }) {
   const calendar = contributionsCollection.contributionCalendar;
   const weeks = calendar.weeks;
+  const monthName = new Intl.DateTimeFormat('en', { month: 'short', timeZone: 'UTC' });
+  const monthLabels = weeks.map((week, column) => {
+    const firstOfMonth = week.contributionDays.find(day => day.date.endsWith('-01'));
+    if (!firstOfMonth) return '';
+    const month = monthName.format(new Date(firstOfMonth.date + 'T00:00:00Z'));
+    return `<text x="${32 + column * 14}" y="103">${month}</text>`;
+  }).join('');
   const days = weeks.flatMap(week => week.contributionDays);
   let streak = 0;
   let longest = 0;
@@ -68,6 +75,7 @@ function renderGarden({ contributionsCollection, repositories }) {
 <text x="32" y="288" font-size="14">Primary languages across recent public repositories</text>
 <text x="32" y="307" font-size="14">${primary ? escapeXml(primary) : 'No primary languages available'}</text>
 </g>
+<g fill="#59405C" font-family="sans-serif" font-size="10">${monthLabels}</g>
 ${plots}
 <g class="cat"><g transform="translate(38 215)" fill="#FFC8DD" stroke="#59405C" stroke-width="1.5" stroke-linecap="round"><path d="M0 8 3 0l6 4h9l6-4 3 8q4 15-13 15T0 8Z"/><path d="M26 17q11 1 10-7M7 12l3 1m8-1 3-1" fill="none"/></g></g>
 </svg>\n`;
