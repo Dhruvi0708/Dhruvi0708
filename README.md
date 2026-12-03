@@ -6,7 +6,7 @@
 
 ## Behind the Screen 🎀
 
-<img src="assets/characters/developer.svg" align="right" width="126" alt="Chibi Dhruvi wearing blue headphones">
+<img src="assets/characters/developer.svg" align="right" width="146" alt="Illustration of Dhruvi in lavender glasses sketching ideas in a notebook">
 
 I’m **Dhruvi Patel**, a **B.Tech Computer Science and Engineering student (2024–2028)**. I enjoy figuring out how software works beneath the interface, then building something people can actually use. Lately that’s meant desktop search, AI-powered apps, and learning how to test an idea as carefully as I design it.
 
