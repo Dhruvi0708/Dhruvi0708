@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title id="title">Dhruvi sketching ideas in a notebook</title>
+  <defs>
+    <pattern id="paper" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8CACAD" opacity=".5"/>
+    </pattern>
+    <clipPath id="frame"><rect width="200" height="200" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="200" height="200" fill="#D8ECE8"/>
+    <rect width="200" height="200" fill="url(#paper)"/>
+    <circle cx="98" cy="86" r="64" fill="#FFF5E4"/>
+    <g stroke="#59405C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M58 91Q26 97 35 133q10 26-12 35 37 10 48-31l8-39Z" fill="#44334B"/>
+      <path d="M46 98q-4-13 9-19l13 9-10 17Z" fill="#EFA6BD"/>
+      <path d="M50 111Q32 79 56 51q16-20 48-18 26 3 33 26 5 17-7 40l-18 33Z" fill="#44334B"/>
+      <path d="M49 151q2-31 33-32l17 1q23 9 28 32l-15 24H45Z" fill="#CDB4DB"/>
+      <path d="m79 113-2 12q13 12 24-1l-3-14Z" fill="#F4BD9F"/>
+      <path d="M62 85q25-5 38-30 8 12 27 17l1 11q1 7 6 11-1 4-8 5-3 22-27 23-27-1-35-25-13 2-13-8 0-7 11-4Z" fill="#F8CEB3"/>
+      <path d="M73 88h10m24 1h8" fill="none"/>
+      <rect x="82" y="80" width="23" height="17" rx="5" fill="#FFF5E4" fill-opacity=".57"/>
+      <path d="M105 85h9m-22 5q3 3 6 0m16 15q4 2 8-1" fill="none"/>
+      <path d="m92 101 4 1" stroke="#DA829E" stroke-width="4"/>
+      <path d="M80 44q14-6 28 0" fill="none" stroke="#79647D"/>
+      <path d="M0 164h200v36H0Z" fill="#F8D9B2"/>
+      <path d="m90 177 20-31 23 5 22-5 22 28-30 7-17-6Z" fill="#FFF5E4"/>
+      <path d="m133 151-3 24m-22-14 15-2m-19 9 16-2m22-7 11-3m-11 10 17-4" fill="none" stroke="#A388A6" stroke-width="1.5"/>
+      <path d="m60 139 23 17 26-7 8 9-33 13q-9 3-17-2l-15-11" fill="#CDB4DB"/>
+      <path d="m109 149 9-5 10 7-5 9-6-2Z" fill="#F8CEB3"/>
+      <path d="m138 132-14 22-4 3 1-5 14-22Z" fill="#E9A0AF"/>
+      <path d="M147 57h22v24h-22Z" fill="#F9CEE1" transform="rotate(9 158 69)"/>
+      <path d="m153 65-4 4 4 4m8-8 4 4-4 4" fill="none" stroke-width="1.6"/>
+      <path d="M23 54v14m-7-7h14m134 41v12m-6-6h12" stroke="#976797"/>
+    </g>
+  </g>
+</svg>
