@@ -1,6 +1,6 @@
 # Hey there, I’m Dhruvi! ♡
 
-<p align="center"><img src="assets/banners/hero.svg" alt="Dhruvi, a dark-haired chibi developer with headphones, a heart-sticker laptop, and a sleepy cat under a pastel moon." width="800"></p>
+<p align="center"><img src="assets/banners/hero-spaced.svg" alt="Dhruvi, a dark-haired chibi developer with headphones, a heart-sticker laptop, and a sleepy cat under a pastel moon." width="800"></p>
 
 <p align="center"><img src="assets/animations/typing.svg" alt="A girl who loves building things. Software developer in the making. Exploring AI and ML. Turning coffee into code. Learning, building and growing every day." width="600"></p>
 
