@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="172" viewBox="0 0 200 172" role="img" aria-labelledby="title">
+<title id="title">A sleepy cream cat curled up on a crescent moon</title>
+<defs><linearGradient id="dusk" x1="0" x2="0" y2="1"><stop stop-color="#C7B5E4"/><stop offset="1" stop-color="#E4DCF4"/></linearGradient></defs>
+<rect width="200" height="172" rx="26" fill="url(#dusk)"/>
+<g fill="#FFF5DF"><path d="M146 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="m49 33 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="171" cy="63" r="2.2"/><circle cx="30" cy="68" r="2"/><circle cx="115" cy="25" r="2.5"/></g>
+<path d="M91 33a55 55 0 1 0 61 77A47 47 0 0 1 91 33Z" fill="#FFE4A6" stroke="#765B77" stroke-width="2"/>
+<path d="M53 98a44 44 0 0 0 24 30" fill="none" stroke="#FFF4D3" stroke-linecap="round" stroke-width="3"/>
+<g stroke="#59405C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M104 117q-9-18 7-32 18-16 37-1 14 11 9 27-5 14-31 15Z" fill="#FFF5E4"/>
+  <path d="M142 94q13 4 11 13-3 13-20 11-9-1-8-6 1-4 8-3 7 1 9-3" fill="#F7D9C0"/>
+  <path d="m85 98 5-15 12 8 9 1 11-8 3 16q7 4 5 12-3 11-22 11-22 0-26-11-2-7 3-14Z" fill="#FFF5E4"/>
+  <path d="m92 91-2 6m29-6 2 7" stroke="#E39BB5"/>
+  <path d="M91 106q3 4 7 0m15 0q4 4 7 0m-17 5 2 2 2-2" fill="none" stroke-width="1.6"/>
+  <path d="M87 111h4m29 0h4" stroke="#E39BB5" stroke-width="3"/>
+</g>
+<path d="M13 130q-2-8 8-11 4-11 15-5 7-8 15-1 10-1 13 8 9 0 11 9Zm121 16q1-8 10-9 5-10 14-5 8-5 13 3 11 0 13 11Z" fill="#F7F1FF"/>
+</svg>
