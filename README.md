@@ -20,7 +20,7 @@ I’m a former **QA Intern at Fleetx** and the **Web Development Lead at Deviato
 - ⭐ **Hackathons** · Built and iterated alongside other developers at technical events.
 - 💜 **Deviators Club** · Became Web Development Lead.
 - ✨ **Independent projects** · Built desktop, web, and machine-learning apps.
-- 🌙 **DSA practice** · Share accepted Java solutions in my [LeetCode repository](https://github.com/Dhruvi0708/Leetcode).
+- 🌙 **DSA practice** · Solved 139 problems in Java when this profile was updated. [LeetCode profile](https://leetcode.com/u/DhruviPatel_2006/) · [Solutions repository](https://github.com/Dhruvi0708/Leetcode)
 
 ## My Little Tech Toolbox
 
@@ -39,7 +39,7 @@ I’m a former **QA Intern at Fleetx** and the **Web Development Lead at Deviato
 <table>
 <tr><td width="50%" valign="top"><img src="assets/projects/recall.svg" width="136" alt="RecallX illustrated project icon"><br><strong><a href="https://github.com/Dhruvi0708/RecallX">RecallX</a></strong><br>A local-first desktop search assistant with on-device OCR and semantic search.<br><sub>Electron · TypeScript · SQLite<br>Local app with documented setup</sub></td><td width="50%" valign="top"><img src="assets/projects/astrion.svg" width="136" alt="Astrion illustrated project icon"><br><strong><a href="https://github.com/Dhruvi0708/Astrion">Astrion</a></strong><br>An evidence-linked knowledge graph that helps trace claims and surface contradictions.<br><sub>React · FastAPI · PostgreSQL · Neo4j<br>Phase 3 development</sub></td></tr>
 <tr><td width="50%" valign="top"><img src="assets/projects/truth.svg" width="136" alt="TruthLens AI illustrated project icon"><br><strong><a href="https://github.com/Dhruvi0708/TruthLens-AI">TruthLens AI</a></strong><br>An NLP classifier for political and world news articles, packaged as a Streamlit app.<br><sub>Python · scikit-learn · Streamlit · Docker<br>Local app with tests</sub></td><td width="50%" valign="top"><img src="assets/projects/nutri.svg" width="136" alt="NutriAI illustrated project icon"><br><strong><a href="https://github.com/Dhruvi0708/NutriAI-Recommendation-System">NutriAI</a></strong><br>Finds similar recipes using ingredients, cuisine, and nutrition.<br><sub>Python · Pandas · scikit-learn · Streamlit<br>Local app with documented setup</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/projects/green.svg" width="136" alt="GreenBin AI illustrated project icon"><br><strong><a href="https://github.com/Dhruvi0708/GreenBinAI">GreenBin AI</a></strong><br>Identifies waste in photos and suggests ways to dispose of it.<br><sub>React · Node.js · MongoDB · Gemini<br>Local app with documented setup</sub></td><td width="50%" valign="top"><img src="assets/characters/cat.svg" width="91" alt="A sleepy cream-colored cat"><br><strong><a href="https://github.com/Dhruvi0708/Portfolio">Signal / Noise</a></strong><br>My portfolio, built as a continuous WebGL experience.<br><sub>React · Three.js · TypeScript · GSAP</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/projects/green.svg" width="136" alt="GreenBin AI illustrated project icon"><br><strong><a href="https://github.com/Dhruvi0708/GreenBinAI">GreenBin AI</a></strong><br>Identifies waste in photos and suggests ways to dispose of it.<br><sub>React · Node.js · MongoDB · Gemini<br>Local app with documented setup</sub></td><td width="50%" valign="top"><img src="assets/characters/cat.svg" width="91" alt="A sleepy cream-colored cat"><br><strong><a href="https://github.com/Dhruvi0708/Portfolio">Signal / Noise</a></strong><br>My portfolio, built as a continuous WebGL experience.<br><sub>React · Three.js · TypeScript · GSAP<br>Public portfolio · <a href="https://dhruviiipatel.vercel.app/">Live site</a></sub></td></tr>
 </table>
 
 ## My Coding Diary 🌙
@@ -64,6 +64,6 @@ Data structures and algorithms · Full-stack development · AI and machine learn
 
 ## Let’s Build Something Magical Together ♡
 
-[GitHub](https://github.com/Dhruvi0708) · [LinkedIn](https://www.linkedin.com/in/dhruvipatel78) · [Portfolio](https://github.com/Dhruvi0708/Portfolio) · [Email](mailto:dhruvipatel6249@gmail.com)
+[GitHub](https://github.com/Dhruvi0708) · [LinkedIn](https://www.linkedin.com/in/dhruvipatel78) · [X](https://x.com/patel_dhru5462) · [Portfolio](https://dhruviiipatel.vercel.app/) · [Email](mailto:dhruvipatel6249@gmail.com)
 
 <p align="center"><img src="assets/banners/footer.svg" width="800" alt="A waving Dhruvi and sleepy cat. Just a girl, becoming her own favourite person ♡. Thanks for stopping by my little corner of the internet!"></p>
