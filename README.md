@@ -19,7 +19,7 @@ I’m a former **QA Intern at Fleetx** and the **Web Development Lead at Deviato
 - 🌷 **IIT Jammu Summer School** · Studied Data Science and Artificial Intelligence.
 - 💜 **Deviators Club** · Became Web Development Lead.
 - ✨ **Projects** · Built desktop, web, and machine-learning apps.
-- 🌙 **DSA practice** · Solved 139 problems in Java when this profile was updated. [LeetCode profile](https://leetcode.com/u/DhruviPatel_2006/) · [Solutions repository](https://github.com/Dhruvi0708/Leetcode)
+- 🌙 **DSA practice** · Solved 175 problems in Java when this profile was updated. [LeetCode profile](https://leetcode.com/u/DhruviPatel_2006/) · [Solutions repository](https://github.com/Dhruvi0708/Leetcode)
 
 ## My Little Tech Toolbox
 
